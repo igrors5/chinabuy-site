@@ -1,4 +1,4 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="ru">
 <head>
 <meta charset="utf-8">
@@ -12,24 +12,25 @@
 <meta property="og:title" content="ChinaBuy — товары из Китая">
 <meta property="og:description" content="Интерактивный демонстрационный магазин товаров из Китая: каталог, корзина, расчёт доставки, оформление заказа и служебная панель.">
 <meta property="og:locale" content="ru_RU">
-<link rel="icon" href="assets/img/logo.jpeg" type="image/jpeg">
-<link rel="stylesheet" href="assets/css/style.css?v=20261212-manager3">
+<link rel="icon" href="assets/img/logo.png" type="image/png">
+<link rel="preload" as="image" href="assets/img/hero-sport.svg" type="image/svg+xml" fetchpriority="high">
+<link rel="stylesheet" href="assets/css/style.css?v=20261218-perf2">
 </head>
-<body>
-<script>try{document.body.setAttribute("data-theme",localStorage.getItem("chinabuy_theme_v1")==="light"?"light":"dark")}catch(e){document.body.setAttribute("data-theme","dark")}</script>
+<body data-theme="dark">
+<script>try{if(localStorage.getItem("chinabuy_theme_v1")==="light")document.body.setAttribute("data-theme","light")}catch(e){}</script>
 <header class="header"><div class="header-inner">
 <a class="logo" href="#/"><span class="logo-mark">C</span> china<span>buy</span></a>
 <form class="search" id="search-form" role="search"><input type="search" name="q" placeholder="Найти товары..." aria-label="Поиск товаров"><button type="submit" aria-label="Искать"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg></button></form>
 <nav class="main-nav"><a href="#/catalog">Каталог</a><a href="#/delivery">Доставка</a><a href="#/help">Помощь</a></nav>
 <div class="header-actions">
 <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Переключить тему">◐</button>
-<span id="header-profile"></span>
-<a class="cart-button" href="#/cart" aria-label="Корзина">🛒 <span>Корзина</span><b id="cart-count">0</b></a>
+<span id="header-profile" data-sig="guest"><button class="icon-link auth-open" type="button"><span class="profile-icon" aria-hidden="true">♙</span><span>Войти</span></button></span>
+<a class="cart-button" href="#/cart">🛒 <span>Корзина</span><b id="cart-count">0</b></a>
 </div><button class="menu-toggle" id="menu-toggle" aria-label="Меню">☰</button></div></header>
-<main id="app"></main>
+<main id="app" data-layout="index"><div class="home-skeleton"></div></main>
 <footer class="footer" id="help">
   <div class="footer-main"><a class="logo footer-logo" href="#/"><span class="logo-mark">C</span> china<span>buy</span></a><p>Интересные товары из Китая<br>для повседневной жизни.</p></div>
-  <div><b>Покупателям</b><a href="#/delivery">Доставка</a><a href="#/">Помощь</a><a href="#/privacy" target="_blank" rel="noopener">Политика конфиденциальности</a><a href="#/terms" target="_blank" rel="noopener">Пользовательское соглашение</a></div>
+  <div><b>Покупателям</b><a href="#/delivery">Доставка</a><a href="#/help">Помощь</a><a href="#/privacy" target="_blank" rel="noopener">Политика конфиденциальности</a><a href="#/terms" target="_blank" rel="noopener">Пользовательское соглашение</a></div>
   <div><b>Связаться с нами</b><a href="mailto:hello@chinabuy.example">hello@chinabuy.example</a></div>
   <div><b>Команде</b><a href="#/staff-login">Вход для команды</a><b>Оплата</b><div class="footer-payments"><span>VISA</span><span>MC</span><span>МИР</span><span>SberPay</span><span>Alipay</span><span>WeChat Pay</span></div></div>
   <div class="copyright">© 2026 ChinaBuy. Все права защищены.</div>
@@ -40,7 +41,7 @@
 <p class="modal-note">Для сотрудников используйте отдельную форму <a href="#/staff-login">«Вход для команды»</a>.</p></div></div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <noscript><p style="max-width:640px;margin:40px auto;padding:0 24px;font-family:Arial,sans-serif">Для работы каталога, корзины и оформления заказа нужен JavaScript.</p></noscript>
-<script src="assets/js/data.js?v=20261212" defer></script>
-<script src="assets/js/app.js?v=20261212" defer></script>
+<script src="assets/js/data.js?v=20261218-perf2" defer></script>
+<script src="assets/js/app.js?v=20261218-perf2" defer></script>
 </body>
 </html>
